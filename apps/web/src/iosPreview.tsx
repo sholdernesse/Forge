@@ -14,7 +14,7 @@ function ForgePreview() {
       <h1>Explore the exercise library</h1>
       <p>Find an exercise by name, equipment, or muscles worked. Each guide includes form and anatomy illustrations.</p>
       <button type="button" className="primary-action" onClick={() => setOpen(true)}><BookOpen size={20} /> Open exercise lookup</button>
-      <p className="ios-preview-note">This preview works offline. Accounts, workouts, and nutrition logging aren’t available in this build.</p>
+      <p className="ios-preview-note">This exercise guide needs no account. Workouts and nutrition logging aren’t available in this build.</p>
     </main>
     {open && <MovementLibrary onClose={() => setOpen(false)} />}
   </>;
