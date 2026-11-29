@@ -34,7 +34,23 @@ Candidate `2026-11-22-candidate-1` incorporates the repository's configured
 Azure retention periods, the existing withdrawal/deletion behavior, and
 OpenAI's published default abuse-monitoring retention. Its substantive
 health-data consent and public privacy disclosures differ from the source
-identified above; the earlier owner approval does not silently extend to these
-changes. The canonical policy stays unapproved while the actual support mailbox,
-deployed provider settings, consent-receipt retention, and legal operating name
-are verified. The separate draft file remains historical working material.
+identified above; the earlier owner approval did not silently extend to these
+changes. The separate draft file remains historical working material.
+
+## Candidate owner approval — November 28, 2026
+
+Shane Holdernesse explicitly approved the health-data consent and privacy
+candidate in conversation. This approval applies to the exact candidate files:
+
+| Material | SHA-256 |
+| --- | --- |
+| `apps/api/src/consent.ts` | `92ba7b9f8358c5176cbb4dba0700522bee374ac5066b15c88b968e5c58d64090` |
+| `apps/web/src/PublicDocumentPage.tsx` | `e536f6e90af3b0127b29c56e1843c55bb2adeb9fb043df18949b49732f9c34a5` |
+
+The previous owner approval continues to cover the terms and fitness waiver;
+this approval covers the revised health-data consent and privacy notice. It is
+owner content approval, not evidence that the actual support mailbox, deployed
+provider settings, agreement-receipt retention, or filed legal operating name
+have been verified. The canonical policy remains `approved: false`, so users
+cannot sign it or access personal features in production. Verify these facts
+and complete release acceptance before activating the policy for external beta.

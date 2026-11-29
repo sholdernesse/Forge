@@ -20,9 +20,11 @@ instruction still block external consent and deployment.
 The follow-up `2026-11-22-candidate-1` replaces that instruction with concrete
 disclosures supported by the repository and OpenAI's published default data
 controls. It also revises the public privacy notice. The candidate remains
-unapproved pending verification of the actual deployment, identity-provider
-process, consent-receipt retention, and operator name, followed by review of
-the revised wording. Earlier `draft-3` descriptions below are history.
+inactive pending verification of the actual deployment, identity-provider
+process, consent-receipt retention, and operator name. The release owner
+approved the revised health-data consent and privacy wording on November 28,
+2026; see the exact hashes in the owner review record. Earlier `draft-3`
+descriptions below are history.
 
 `apps/api/src/consent.ts` is the canonical versioned policy. Its approval status is deliberately **false**. No environment flag can approve draft agreements, and consent cannot be disabled in production. The October 22 revision stages the release-owner-selected wording from `fitness-participation-consent.DRAFT.md` in the canonical fitness document as `2026-10-22-draft-2`. It adds voluntary participation, personal responsibility, a limited release of claims, and a prominent instruction to stop immediately if discomfort occurs and seek medical advice from the user’s doctor before resuming. The signup checkbox explicitly discloses the proposed waiver. This supersedes the earlier acknowledgment-only draft; it is **not** legally approved or available for signature. On October 26, the owner supplied the operating name **Patriot Technology Access and Identity Solutions, trading as gnosislab.io** and subsequently clarified that the business will be formed as an LLC. Registration is pending; the intended name is **Patriot Technology Access and Identity Solutions LLC, trading as gnosislab.io**. The current draft retains the name without an LLC suffix until formation and the filed name are confirmed; the beta scope is U.S. residents aged 18+, by invitation. These details are staged in version `2026-10-26-draft-3` across the current documents. Public disclosures, retention terms, and final approval remain unresolved.
 
