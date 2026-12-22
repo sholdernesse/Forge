@@ -1,0 +1,13 @@
+applications:
+  - appRoot: apps/web
+    customHeaders:
+      - pattern: '**/*'
+        headers:
+          - key: Content-Security-Policy
+            value: "default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+          - key: X-Content-Type-Options
+            value: nosniff
+          - key: Referrer-Policy
+            value: no-referrer
+          - key: X-Frame-Options
+            value: DENY
